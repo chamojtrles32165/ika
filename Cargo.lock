@@ -2535,7 +2535,7 @@ dependencies = [
  "rustls 0.23.27",
  "serde",
  "shared-crypto",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "sui-http",
  "sui-macros",
  "sui-protocol-config",
@@ -3171,7 +3171,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1145d32e826a7748b69ee8fc62d3e6355ff7f1051df53141e7048162fc90481b"
 dependencies = [
  "data-encoding",
- "syn 1.0.109",
+ "syn 2.0.104",
 ]
 
 [[package]]
@@ -3523,7 +3523,7 @@ dependencies = [
  "libc",
  "option-ext",
  "redox_users 0.5.0",
- "windows-sys 0.59.0",
+ "windows-sys 0.60.2",
 ]
 
 [[package]]
@@ -6065,7 +6065,7 @@ dependencies = [
  "serde_with",
  "static_assertions",
  "strum 0.27.1",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "sui-config",
  "sui-macros",
  "sui-types",
@@ -7597,7 +7597,7 @@ dependencies = [
  "serde_json",
  "sha2 0.9.9",
  "strum 0.27.1",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "tempfile",
  "url",
  "vfs",
@@ -12259,7 +12259,7 @@ version = "0.27.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f64def088c51c9510a8579e3c5d67c65349dcf755e5479ad3d010aa6454e2c32"
 dependencies = [
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
 ]
 
 [[package]]
@@ -12290,14 +12290,13 @@ dependencies = [
 
 [[package]]
 name = "strum_macros"
-version = "0.27.1"
+version = "0.27.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c77a8c5abcaf0f9ce05d62342b7d298c346515365c36b673df4ebe3ced01fde8"
+checksum = "7695ce3845ea4b33927c055a39dc438a45b059f7c1b3d91d38d10355fb8cbca7"
 dependencies = [
  "heck 0.5.0",
  "proc-macro2",
  "quote",
- "rustversion",
  "syn 2.0.104",
 ]
 
@@ -12566,7 +12565,7 @@ dependencies = [
  "serde_json",
  "serde_with",
  "shared-crypto",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "sui-authority-aggregation",
  "sui-config",
  "sui-json-rpc-api",
@@ -12679,7 +12678,7 @@ dependencies = [
  "simple_moving_average",
  "static_assertions",
  "strum 0.27.1",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "sui-authority-aggregation",
  "sui-config",
  "sui-execution",
@@ -13090,7 +13089,7 @@ dependencies = [
  "serde_with",
  "simulacrum",
  "strum 0.27.1",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "sui-config",
  "sui-core",
  "sui-data-ingestion-core",
@@ -14222,7 +14221,7 @@ dependencies = [
  "signature 1.6.4",
  "static_assertions",
  "strum 0.27.1",
- "strum_macros 0.27.1",
+ "strum_macros 0.27.2",
  "sui-enum-compat-util",
  "sui-macros",
  "sui-protocol-config",
